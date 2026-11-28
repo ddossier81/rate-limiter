@@ -1,0 +1,42 @@
+{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "description": "Three rate-limiting algorithms behind one interface, with a bounded in-memory store and an HTTP middleware. Zero runtime dependencies.",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "simulate": "tsx scripts/simulate.ts",
+    "example": "tsx examples/express-server.ts",
+    "check": "npm run lint && npm run typecheck && npm run coverage && npm run build"
+  },
+  "keywords": [
+    "rate-limiter",
+    "token-bucket",
+    "sliding-window",
+    "fixed-window",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "express": "^5.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
